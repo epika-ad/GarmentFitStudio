@@ -1,0 +1,31 @@
+GarmentFit Studio - third-party software
+=========================================
+
+GarmentFit Studio includes the open-source components below. Each one keeps its own licence; the full licence texts are
+in the "licenses" folder next to the program. No component is modified.
+
+Component            Licence                         Use
+-------------------  ------------------------------  ---------------------------------------------
+Python 3.12          PSF License                     runtime
+ufbx                 MIT or public domain (dual)     reading FBX files
+NumPy                BSD-3-Clause                    arrays and maths
+SciPy                BSD-3-Clause                    spatial search, optimisation
+trimesh              MIT                             mesh queries
+embreex / Embree     BSD-2-Clause / Apache-2.0       fast ray casting
+Rtree / libspatialindex  MIT                         spatial index (trimesh)
+pyfqmr               MIT                             mesh simplification
+NetworkX             BSD-3-Clause                    mesh graph helpers (trimesh)
+moderngl / glcontext MIT                             offscreen check renders
+OpenCV (headless)    Apache-2.0                      texture processing
+Pillow               MIT-CMU (HPND)                  image files
+pygltflib            MIT                             GLB / glTF reading
+PySide6 / Qt 6       LGPL-3.0                        desktop window
+
+Qt / PySide6 (LGPL-3.0)
+-----------------------
+GarmentFit Studio uses Qt 6 through PySide6 under the GNU Lesser General Public License v3. Qt is used as separate,
+dynamically loaded libraries (the PySide6 and Qt DLLs in the program folder). You may replace them with your own build of
+the same version; the program will use it. The Qt and PySide6 source code is available at https://download.qt.io and
+https://code.qt.io/cgit/pyside/pyside-setup.git. A copy of the LGPL-3.0 and GPL-3.0 texts is in licenses/.
+
+Nothing in GarmentFit Studio needs Blender, Autodesk FBX SDK or any paid library. The FBX writer is our own code.
